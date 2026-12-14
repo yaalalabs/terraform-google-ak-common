@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Moved to [`open-agent-kernel/terraform-google-ak-common`](https://github.com/open-agent-kernel/terraform-google-ak-common); registry source `open-agent-kernel/ak-common/google`. This repository is archived and gets no new versions.
+
 # Open Agent Kernel - GCP Common Infrastructure Modules
 
 A collection of reusable Terraform modules for building GCP infrastructure, optimized for serverless and containerized applications.
